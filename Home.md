@@ -1,0 +1,1 @@
+Welcome to the elixir-sips-site wiki!  The most common complaint people have is with Errata from the earlier episodes due to changes in the language.  If that's what you're here for, just go to [the Errata page.](errata)
