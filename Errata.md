@@ -66,3 +66,7 @@ end
 ## Episode 014 - OTP Part 1: Servers
 
 `use GenServer.Behaviour` should now just be `use GenServer`.
+
+## Episode 015 - OTP Part 2: GenFSM
+
+`GenFSM` is now deprecated.  There are various FSM libraries you might use instead.  I don't have a great suggestion yet, but you might look at [plain_fsm](https://github.com/uwiger/plain_fsm).
