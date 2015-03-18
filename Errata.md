@@ -26,10 +26,14 @@ should be this:
 
 Dynamo is a dead end, and I would be flabbergasted if these still work.
 
-## Episode 10 - List Comprehensions
+## Episode 010 - List Comprehensions
 
 For those who are wondering, lc has been replaced with for. Example:
 
 ```elixir
 for x <- [1,2,3,4], do: x*2
 ```
+
+## Episode 011 - Records
+
+Records have been deprecated for Structs in 0.13.0. [http://elixir-lang.org/blog/2014/04/21/elixir-v0-13-0-released/](http://elixir-lang.org/blog/2014/04/21/elixir-v0-13-0-released/)
