@@ -37,3 +37,28 @@ for x <- [1,2,3,4], do: x*2
 ## Episode 011 - Records
 
 Records have been deprecated for Structs in 0.13.0. [http://elixir-lang.org/blog/2014/04/21/elixir-v0-13-0-released/](http://elixir-lang.org/blog/2014/04/21/elixir-v0-13-0-released/)
+
+## Episode 012 - Processes
+
+The syntax for sending messages to processes changed.  Instead of `<-` you now `send(pid, message)`.  Here's the example code, with the fix:
+
+```elixir
+defmodule Ping do
+  def start do
+    receive do
+      {:pong, pid} -> Process.send(pid, {:ping, self}, [])
+    end
+  end
+end
+
+
+defmodule PingTest do
+  use ExUnit.Case
+
+  test "it responds to a pong with a ping" do
+    ping = spawn_link(Ping, :start, [])
+    Process.send ping, {:pong, self}, []
+    assert_receive {:ping, ^ping}
+  end
+end
+```
