@@ -76,3 +76,26 @@ end
 Running Elixir v0.12.5 or later the `%` symbol for sigils was deprecated so use `~` instead.
 
 So `%r` should be entered as `~r` instead: `Regex.split(~r/ /, stripped, trim: true)`
+
+## Episode 017 - Enum, Part 1
+
+A note from a subscriber:
+
+`Enum.chunks` has become `Enum.chunk` - [https://pragprog.com/titles/elixir/release_info](https://pragprog.com/titles/elixir/release_info)
+
+Likewise `Enum.chunks_by` has become `Enum.chunk_by`
+
+Also Elixir has changed how it prints lists containing ASCII characters. (info: [https://github.com/elixir-lang/elixir/issues/2757](https://github.com/elixir-lang/elixir/issues/2757) )
+
+So in recent versions of Elixir you will get this:
+
+```
+> Enum.chunk_by([1, 2, 2, 3, 4, 4, 6, 7, 7], fn(x) -> rem(x, 2) == 1 end)
+# [[1], [2, 2], [3], [4, 4, 6], '\a\a']
+```
+
+Whereas Josh got:
+
+```
+# [[1], [2, 2], [3], [4, 4, 6], [7, 7]]
+```
