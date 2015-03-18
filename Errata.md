@@ -117,7 +117,7 @@ Enum.first([1,2,3]) is now . . . List.first([1,2,3])
 # 3
 ```
 
-## Episode 020 - GenEvent
+## Episode 020 - OTP Part 3: GenEvent
 
 The API for GenEvent seems to have changed: [https://gist.github.com/halfdan/65552741fff9103a9c00](https://gist.github.com/halfdan/65552741fff9103a9c00)
 
