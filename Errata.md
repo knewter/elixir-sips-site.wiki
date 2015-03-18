@@ -21,3 +21,7 @@ should be this:
 ```elixir
 ~r([aeiou])
 ```
+
+## Episode 007, 008, and 009 - Dynamo
+
+Dynamo is a dead end, and I would be flabbergasted if these still work.
