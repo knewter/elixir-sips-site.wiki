@@ -99,3 +99,20 @@ Whereas Josh got:
 ```
 # [[1], [2, 2], [3], [4, 4, 6], [7, 7]]
 ```
+
+## Episode 018 - Enum, Part 2
+
+A subscriber provided some nice notes re: some differences since this was recorded:
+
+`Enum.first` was deprecated in Elixir v0.12.2:
+
+[Enum] Deprecate Enum.first/1 in favor of Enum.at/2 and List.first/1
+
+Enum.first([1,2,3]) is now . . . List.first([1,2,3])
+
+```
+> List.first([1,2,3])
+# 1
+> Enum.at([1,2,3], 2)
+# 3
+```
