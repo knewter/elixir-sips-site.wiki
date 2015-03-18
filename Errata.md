@@ -70,3 +70,9 @@ end
 ## Episode 015 - OTP Part 2: GenFSM
 
 `GenFSM` is now deprecated.  There are various FSM libraries you might use instead.  I don't have a great suggestion yet, but you might look at [plain_fsm](https://github.com/uwiger/plain_fsm).
+
+## Episode 016 - Pipe Operator
+
+Running Elixir v0.12.5 or later the `%` symbol for sigils was deprecated so use `~` instead.
+
+So `%r` should be entered as `~r` instead: `Regex.split(~r/ /, stripped, trim: true)`
