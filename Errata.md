@@ -116,3 +116,21 @@ Enum.first([1,2,3]) is now . . . List.first([1,2,3])
 > Enum.at([1,2,3], 2)
 # 3
 ```
+
+## Episode 020 - GenEvent
+
+The API for GenEvent seems to have changed: [https://gist.github.com/halfdan/65552741fff9103a9c00](https://gist.github.com/halfdan/65552741fff9103a9c00)
+
+`GenEvent.Behaviour` doesn't exist anymore - it's now just `GenEvent`.
+ 
+Also `handle_event` now takes 2 arguments (the 1st argument is the event and the 2nd argument is the state):
+
+```elixir
+def handle_event({:hit, amount}, hp) do
+{:ok, hp - amount}
+end
+
+def handle_event({:heal, amount}, hp) do
+{:ok, hp + amount}
+end
+```
