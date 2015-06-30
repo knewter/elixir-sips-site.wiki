@@ -36,7 +36,7 @@ Dynamo is a dead end, and I would be flabbergasted if these still work.
 
 ## Episode 010 - List Comprehensions
 
-For those who are wondering, lc has been replaced with for. Example:
+For those who are wondering, `lc` has been replaced with `for`. Example:
 
 ```elixir
 for x <- [1,2,3,4], do: x*2
