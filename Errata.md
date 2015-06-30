@@ -4,6 +4,14 @@ This page is for a list of Errata from earlier episodes.  I'll try to update all
 
 This episode was from before there were packages or releases.  I would suggest just doing what's defined in the [Elixir Install Guide](http://elixir-lang.org/install.html).
 
+## Episode 002 - Basic Elixir
+
+This episode refers to an earlier version of sigils in its Regex example.  The regex line should now be:
+
+```elixir
+Regex.replace ~r/[aeiou]/, "Beginning Elixir", "z" # "Bzgznnzng Elzxzr"
+```
+
 ## Episode 005 - Mix and Modules
 
 You'll need to run "elixirc lib/modules_example.ex" to generate the documentation at around the 5:00 minute mark. Otherwise, you'll see an error "ModulesExample was not compiled with docs".
