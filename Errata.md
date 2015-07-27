@@ -142,3 +142,21 @@ def handle_event({:heal, amount}, hp) do
 {:ok, hp + amount}
 end
 ```
+
+## Episode 022 - OTP, Part 4: Supervisors
+### GenServer APIs
+`GenServer.Behaviour` doesn't exist anymore - it's now just `GenServer`.
+
+Also, calls to `:gen_server.call` and `:gen_server.cast` should instead be `GenServer.call` and `GenServer.cast`.
+
+The `start_link` definition should now be:
+```elixir
+def start_link do
+  GenServer.start_link(__MODULE__, [], name: :list)
+end
+```
+
+### Supervisor APIs
+`Supervisor.Behaviour` doesn't exist anymore - it's now just `Supervisor`.
+
+Calls to `:supervisor` should instead be `Supervisor`.
