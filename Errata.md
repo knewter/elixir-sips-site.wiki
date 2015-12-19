@@ -125,6 +125,19 @@ Enum.first([1,2,3]) is now . . . List.first([1,2,3])
 # 3
 ```
 
+## Episode 0190 - Enum, Part 3
+
+`Enum.zip` will now ignore a tuple if one list is shorter then the other.
+
+```
+iex(72)> Enum.zip(1..5, 4..9)
+[{1, 4}, {2, 5}, {3, 6}, {4, 7}, {5, 8}]
+iex(73)> Enum.zip(1..5, 4..5)
+[{1, 4}, {2, 5}]
+```
+
+There is also the `Enum.unzip` method.
+
 ## Episode 020 - OTP Part 3: GenEvent
 
 The API for GenEvent seems to have changed: [https://gist.github.com/halfdan/65552741fff9103a9c00](https://gist.github.com/halfdan/65552741fff9103a9c00)
