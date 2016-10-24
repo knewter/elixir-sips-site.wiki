@@ -125,7 +125,7 @@ Enum.first([1,2,3]) is now . . . List.first([1,2,3])
 # 3
 ```
 
-## Episode 0190 - Enum, Part 3
+## Episode 019 - Enum, Part 3
 
 `Enum.zip` will now ignore a tuple if one list is shorter then the other.
 
